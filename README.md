@@ -4,16 +4,18 @@ Objective
 A simple React application that allows users to input two numbers and dynamically display their sum.
 This project demonstrates:
 
-Handling state with React Hooks (useState)
+Managing state with React Hooks (useState)
 
-Controlled components (form inputs)
+Controlled form components
 
 Event handling (onChange, onClick)
 
-Dynamic rendering in React
+Rendering dynamic UI
 
 Project Structure
 sum-app/
+├── public/
+│   └── index.html
 ├── src/
 │   ├── components/
 │   │   └── SumCalculator.jsx
@@ -23,39 +25,37 @@ sum-app/
 ├── package.json
 └── README.md
 
-Installation & Run
+Installation and Run
 
-Clone or create the React project
+Clone the project
 
-npx create-react-app sum-app
-cd sum-app
+git clone https://github.com/tinphan247/Sum-App-React.git
+cd Sum-App-React
 
-
-Replace the contents of the src folder with the files from this project.
 
 Install dependencies
 
 npm install
 
 
-Start the app
+Run the application
 
 npm start
 
 
-Then open your browser at http://localhost:3000
+Then open the browser at http://localhost:3000.
 
 Features
 
-Two input fields for number entry
+Two input fields for entering numbers
 
-“Calculate Sum” button
+"Calculate Sum" button
 
-Displays the calculated result instantly
+Displays result dynamically
 
-Validation for empty or non-numeric inputs
+Validates empty or invalid input
 
-Simple, clean UI with responsive layout
+Clean and simple UI
 
 Technologies Used
 
@@ -65,29 +65,26 @@ useState Hook
 
 CSS for styling
 
-Example UI
-----------------------------
- Sum Calculator
-----------------------------
- Number 1: [   10   ]
- Number 2: [   20   ]
- [ Calculate Sum ]
-----------------------------
- Result: 30
-----------------------------
+Deployment (GitHub Pages)
 
-Deployment
-
-You can deploy this project using:
-
-GitHub Pages
-
-Vercel
-
-Netlify
-
-Example for GitHub Pages:
+Install GitHub Pages
 
 npm install gh-pages --save-dev
-npm run build
+
+
+In package.json, add:
+
+"homepage": "https://tinphan247.github.io/Sum-App-React",
+"scripts": {
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
+}
+
+
+Deploy the project
+
 npm run deploy
+
+
+The app will be available at:
+https://tinphan247.github.io/Sum-App-React
