@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Sum-App-React/static/css/main.f4aba61d.css",
+    "main.js": "/Sum-App-React/static/js/main.512718ca.js",
+    "index.html": "/Sum-App-React/index.html",
+    "main.f4aba61d.css.map": "/Sum-App-React/static/css/main.f4aba61d.css.map",
+    "main.512718ca.js.map": "/Sum-App-React/static/js/main.512718ca.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f4aba61d.css",
+    "static/js/main.512718ca.js"
+  ]
+}
